@@ -25193,7 +25193,25 @@
       "lastModified": "2026-11-25",
       "dateAdded": "2026-11-25",
       "addedAt": "2026-11-25T15:42:45.084Z"
+    },
+    {
+      "id": "mx0yv20vlh9l39rq67k",
+      "name": "Mendy Trilogy KC",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-11-28",
+      "nextFollowUp": "2026-11-29",
+      "notes": "",
+      "lastModified": "2026-11-28",
+      "dateAdded": "2026-11-28",
+      "addedAt": "2026-11-28T22:13:03.103Z"
     }
   ],
-  "lastUpdated": "2026-11-28T17:38:17.874Z"
+  "lastUpdated": "2026-11-28T22:13:03.103Z"
 }
