@@ -24733,16 +24733,17 @@
       "phone": "",
       "social": "",
       "source": "Facebook",
-      "status": "Watched",
+      "status": "Customer",
       "videoSent": true,
       "temperature": "Hot",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-28",
       "nextFollowUp": "2026-11-29",
       "notes": "",
-      "lastModified": "2026-11-28",
+      "lastModified": "2026-11-29",
       "dateAdded": "2026-11-23",
-      "addedAt": "2026-11-23T21:05:44.462Z"
+      "addedAt": "2026-11-23T21:05:44.462Z",
+      "customerSince": "2026-11-29"
     },
     {
       "id": "mwtrambt2a40ke1znqn",
@@ -25213,5 +25214,5 @@
       "addedAt": "2026-11-28T22:13:03.103Z"
     }
   ],
-  "lastUpdated": "2026-11-29T17:59:08.168Z"
+  "lastUpdated": "2026-11-29T17:59:36.979Z"
 }
