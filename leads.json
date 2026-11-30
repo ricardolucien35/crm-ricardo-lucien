@@ -25428,7 +25428,25 @@
       "lastModified": "2026-11-30",
       "dateAdded": "2026-11-30",
       "addedAt": "2026-11-30T17:27:23.564Z"
+    },
+    {
+      "id": "mx3jk3ne9xfn70dnzxr",
+      "name": "Kris Butts",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/profile.php?id=61579020096286",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-11-30",
+      "nextFollowUp": "2026-12-07",
+      "notes": "",
+      "lastModified": "2026-11-30",
+      "dateAdded": "2026-11-30",
+      "addedAt": "2026-11-30T17:27:56.282Z"
     }
   ],
-  "lastUpdated": "2026-11-30T17:27:23.564Z"
+  "lastUpdated": "2026-11-30T17:27:56.282Z"
 }
