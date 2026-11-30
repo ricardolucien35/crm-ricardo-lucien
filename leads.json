@@ -25464,7 +25464,25 @@
       "lastModified": "2026-11-30",
       "dateAdded": "2026-11-30",
       "addedAt": "2026-11-30T17:28:29.412Z"
+    },
+    {
+      "id": "mx3jlnz1pxfmh3wrsc",
+      "name": "Hope Phipps",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/profile.php?id=61591347850156",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-11-30",
+      "nextFollowUp": "2026-12-07",
+      "notes": "",
+      "lastModified": "2026-11-30",
+      "dateAdded": "2026-11-30",
+      "addedAt": "2026-11-30T17:29:09.277Z"
     }
   ],
-  "lastUpdated": "2026-11-30T17:28:29.412Z"
+  "lastUpdated": "2026-11-30T17:29:09.277Z"
 }
