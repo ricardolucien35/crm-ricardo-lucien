@@ -25446,7 +25446,25 @@
       "lastModified": "2026-11-30",
       "dateAdded": "2026-11-30",
       "addedAt": "2026-11-30T17:27:56.282Z"
+    },
+    {
+      "id": "mx3jkt7oij2ecgwic0s",
+      "name": "Jason Klint",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/jason.klint.925",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-11-30",
+      "nextFollowUp": "2026-12-07",
+      "notes": "",
+      "lastModified": "2026-11-30",
+      "dateAdded": "2026-11-30",
+      "addedAt": "2026-11-30T17:28:29.412Z"
     }
   ],
-  "lastUpdated": "2026-11-30T17:27:56.282Z"
+  "lastUpdated": "2026-11-30T17:28:29.412Z"
 }
