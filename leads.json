@@ -25338,7 +25338,25 @@
       "lastModified": "2026-11-30",
       "dateAdded": "2026-11-30",
       "addedAt": "2026-11-30T17:22:30.414Z"
+    },
+    {
+      "id": "mx3jdwi1kd6bdlvckaj",
+      "name": "Greg Fitzgerald",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/greg.fitzz",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-11-30",
+      "nextFollowUp": "2026-12-07",
+      "notes": "",
+      "lastModified": "2026-11-30",
+      "dateAdded": "2026-11-30",
+      "addedAt": "2026-11-30T17:23:07.081Z"
     }
   ],
-  "lastUpdated": "2026-11-30T17:22:30.414Z"
+  "lastUpdated": "2026-11-30T17:23:07.081Z"
 }
