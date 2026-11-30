@@ -25320,7 +25320,25 @@
       "lastModified": "2026-11-30",
       "dateAdded": "2026-11-30",
       "addedAt": "2026-11-30T17:21:56.248Z"
+    },
+    {
+      "id": "mx3jd47icg04po5fgyv",
+      "name": "Clayton Kohler",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/clayton.kohler29",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-11-30",
+      "nextFollowUp": "2026-12-07",
+      "notes": "",
+      "lastModified": "2026-11-30",
+      "dateAdded": "2026-11-30",
+      "addedAt": "2026-11-30T17:22:30.414Z"
     }
   ],
-  "lastUpdated": "2026-11-30T17:21:56.248Z"
+  "lastUpdated": "2026-11-30T17:22:30.414Z"
 }
