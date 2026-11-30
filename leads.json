@@ -25302,7 +25302,25 @@
       "lastModified": "2026-11-30",
       "dateAdded": "2026-11-30",
       "addedAt": "2026-11-30T17:21:28.381Z"
+    },
+    {
+      "id": "mx3jcdugysq9fql1j6e",
+      "name": "Delaney Wright",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/delaney.wright.946",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-11-30",
+      "nextFollowUp": "2026-12-07",
+      "notes": "",
+      "lastModified": "2026-11-30",
+      "dateAdded": "2026-11-30",
+      "addedAt": "2026-11-30T17:21:56.248Z"
     }
   ],
-  "lastUpdated": "2026-11-30T17:21:28.381Z"
+  "lastUpdated": "2026-11-30T17:21:56.248Z"
 }
