@@ -25752,7 +25752,25 @@
       "lastModified": "2026-12-01",
       "dateAdded": "2026-12-01",
       "addedAt": "2026-12-01T19:15:44.216Z"
+    },
+    {
+      "id": "mx52vgiyr34nffc6j2d",
+      "name": "Andrew Quick",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/andrew.quick.7564",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-01",
+      "nextFollowUp": "2026-12-08",
+      "notes": "",
+      "lastModified": "2026-12-01",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T19:16:25.066Z"
     }
   ],
-  "lastUpdated": "2026-12-01T19:15:44.216Z"
+  "lastUpdated": "2026-12-01T19:16:25.066Z"
 }
