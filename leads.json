@@ -25932,7 +25932,25 @@
       "lastModified": "2026-12-01",
       "dateAdded": "2026-12-01",
       "addedAt": "2026-12-01T19:22:16.997Z"
+    },
+    {
+      "id": "mx5382njkfavkin8r9",
+      "name": "Ryan Stacy",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/ryan.m.stacy",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-01",
+      "nextFollowUp": "2026-12-08",
+      "notes": "",
+      "lastModified": "2026-12-01",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T19:26:13.615Z"
     }
   ],
-  "lastUpdated": "2026-12-01T19:22:16.997Z"
+  "lastUpdated": "2026-12-01T19:26:13.615Z"
 }
