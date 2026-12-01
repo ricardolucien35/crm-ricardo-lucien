@@ -25878,7 +25878,25 @@
       "lastModified": "2026-12-01",
       "dateAdded": "2026-12-01",
       "addedAt": "2026-12-01T19:20:28.232Z"
+    },
+    {
+      "id": "mx531e10ayueuyf3ouu",
+      "name": "Celestino Perez",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/celestino.perez.923724",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-01",
+      "nextFollowUp": "2026-12-08",
+      "notes": "",
+      "lastModified": "2026-12-01",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T19:21:01.765Z"
     }
   ],
-  "lastUpdated": "2026-12-01T19:20:28.232Z"
+  "lastUpdated": "2026-12-01T19:21:01.765Z"
 }
