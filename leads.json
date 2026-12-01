@@ -25806,7 +25806,25 @@
       "lastModified": "2026-12-01",
       "dateAdded": "2026-12-01",
       "addedAt": "2026-12-01T19:17:33.268Z"
+    },
+    {
+      "id": "mx52y2bc6h6zzlyke48",
+      "name": "Jack Sturgeon",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/jack.sturgeon.714",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-01",
+      "nextFollowUp": "2026-12-08",
+      "notes": "",
+      "lastModified": "2026-12-01",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T19:18:26.616Z"
     }
   ],
-  "lastUpdated": "2026-12-01T19:17:33.268Z"
+  "lastUpdated": "2026-12-01T19:18:26.616Z"
 }
