@@ -25608,7 +25608,25 @@
       "lastModified": "2026-12-01",
       "dateAdded": "2026-12-01",
       "addedAt": "2026-12-01T19:10:30.719Z"
+    },
+    {
+      "id": "mx52ow4crnuzo2px9m",
+      "name": "Ryan Gadwah",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/profile.php?id=100083287802078",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-01",
+      "nextFollowUp": "2026-12-08",
+      "notes": "",
+      "lastModified": "2026-12-01",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T19:11:18.684Z"
     }
   ],
-  "lastUpdated": "2026-12-01T19:10:30.719Z"
+  "lastUpdated": "2026-12-01T19:11:18.684Z"
 }
