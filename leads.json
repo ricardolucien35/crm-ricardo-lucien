@@ -25770,7 +25770,25 @@
       "lastModified": "2026-12-01",
       "dateAdded": "2026-12-01",
       "addedAt": "2026-12-01T19:16:25.066Z"
+    },
+    {
+      "id": "mx52w8gjkwkwwq4t0sc",
+      "name": "Will Hershberger",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/Will.Hershey",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-01",
+      "nextFollowUp": "2026-12-08",
+      "notes": "",
+      "lastModified": "2026-12-01",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T19:17:01.267Z"
     }
   ],
-  "lastUpdated": "2026-12-01T19:16:25.066Z"
+  "lastUpdated": "2026-12-01T19:17:01.267Z"
 }
