@@ -25860,7 +25860,25 @@
       "lastModified": "2026-12-01",
       "dateAdded": "2026-12-01",
       "addedAt": "2026-12-01T19:19:46.502Z"
+    },
+    {
+      "id": "mx530o5kesbn0v82c0m",
+      "name": "Mitchell Lewis",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/mitchell.lewis.939970",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-01",
+      "nextFollowUp": "2026-12-08",
+      "notes": "",
+      "lastModified": "2026-12-01",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T19:20:28.232Z"
     }
   ],
-  "lastUpdated": "2026-12-01T19:19:46.502Z"
+  "lastUpdated": "2026-12-01T19:20:28.232Z"
 }
