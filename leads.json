@@ -25914,7 +25914,25 @@
       "lastModified": "2026-12-01",
       "dateAdded": "2026-12-01",
       "addedAt": "2026-12-01T19:21:42.049Z"
+    },
+    {
+      "id": "mx53302to895neu4d3d",
+      "name": "Miranda Oley",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/miranda.oley",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-01",
+      "nextFollowUp": "2026-12-08",
+      "notes": "",
+      "lastModified": "2026-12-01",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T19:22:16.997Z"
     }
   ],
-  "lastUpdated": "2026-12-01T19:21:42.049Z"
+  "lastUpdated": "2026-12-01T19:22:16.997Z"
 }
