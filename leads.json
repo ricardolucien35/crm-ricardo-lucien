@@ -25644,7 +25644,25 @@
       "lastModified": "2026-12-01",
       "dateAdded": "2026-12-01",
       "addedAt": "2026-12-01T19:12:19.867Z"
+    },
+    {
+      "id": "mx52qywgzmncvruyiw",
+      "name": "Laura Moore",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/laura.moore.580512",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-01",
+      "nextFollowUp": "2026-12-08",
+      "notes": "",
+      "lastModified": "2026-12-01",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T19:12:55.600Z"
     }
   ],
-  "lastUpdated": "2026-12-01T19:12:19.867Z"
+  "lastUpdated": "2026-12-01T19:12:55.600Z"
 }
