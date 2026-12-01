@@ -25734,7 +25734,25 @@
       "lastModified": "2026-12-01",
       "dateAdded": "2026-12-01",
       "addedAt": "2026-12-01T19:15:11.500Z"
+    },
+    {
+      "id": "mx52ul08z57eq59j2e",
+      "name": "Kaylee Largent",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/kaylee.largent.9",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-01",
+      "nextFollowUp": "2026-12-08",
+      "notes": "",
+      "lastModified": "2026-12-01",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T19:15:44.216Z"
     }
   ],
-  "lastUpdated": "2026-12-01T19:15:11.500Z"
+  "lastUpdated": "2026-12-01T19:15:44.216Z"
 }
