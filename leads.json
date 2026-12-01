@@ -25680,7 +25680,25 @@
       "lastModified": "2026-12-01",
       "dateAdded": "2026-12-01",
       "addedAt": "2026-12-01T19:13:27.301Z"
+    },
+    {
+      "id": "mx52s9tuumq3j9ln29",
+      "name": "Mandy Jo",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/profile.php?id=61596990892304",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-01",
+      "nextFollowUp": "2026-12-08",
+      "notes": "",
+      "lastModified": "2026-12-01",
+      "dateAdded": "2026-12-01",
+      "addedAt": "2026-12-01T19:13:56.418Z"
     }
   ],
-  "lastUpdated": "2026-12-01T19:13:27.301Z"
+  "lastUpdated": "2026-12-01T19:13:56.418Z"
 }
