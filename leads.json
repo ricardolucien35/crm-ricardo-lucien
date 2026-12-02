@@ -26022,7 +26022,25 @@
       "lastModified": "2026-12-02",
       "dateAdded": "2026-12-02",
       "addedAt": "2026-12-02T17:03:14.847Z"
+    },
+    {
+      "id": "mx6dkova0yohys75249",
+      "name": "Luis Lovera",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/luis.lovera.886001",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": "2026-12-09",
+      "notes": "",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T17:03:44.614Z"
     }
   ],
-  "lastUpdated": "2026-12-02T17:03:14.847Z"
+  "lastUpdated": "2026-12-02T17:03:44.614Z"
 }
