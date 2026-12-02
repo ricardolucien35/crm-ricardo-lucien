@@ -25968,7 +25968,25 @@
       "lastModified": "2026-12-02",
       "dateAdded": "2026-12-02",
       "addedAt": "2026-12-02T16:58:18.231Z"
+    },
+    {
+      "id": "mx6dgfm3i9uh300qif9",
+      "name": "Maddie Sibbing",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/maddiesibbing",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": "2026-12-09",
+      "notes": "",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T17:00:25.995Z"
     }
   ],
-  "lastUpdated": "2026-12-02T16:58:18.231Z"
+  "lastUpdated": "2026-12-02T17:00:25.995Z"
 }
