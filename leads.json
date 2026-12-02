@@ -26040,7 +26040,25 @@
       "lastModified": "2026-12-02",
       "dateAdded": "2026-12-02",
       "addedAt": "2026-12-02T17:03:44.614Z"
+    },
+    {
+      "id": "mx6dnlr4b7ubixhe8p6",
+      "name": "Ross Williams",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/ross.williamsjr.3",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": "2026-12-09",
+      "notes": "",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T17:06:00.544Z"
     }
   ],
-  "lastUpdated": "2026-12-02T17:03:44.614Z"
+  "lastUpdated": "2026-12-02T17:06:00.544Z"
 }
