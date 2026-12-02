@@ -26220,7 +26220,25 @@
       "lastModified": "2026-12-02",
       "dateAdded": "2026-12-02",
       "addedAt": "2026-12-02T17:13:52.094Z"
+    },
+    {
+      "id": "mx6dyizoiy576485qmn",
+      "name": "James Watts",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/jameswattsrealestate",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": "2026-12-09",
+      "notes": "",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T17:14:30.180Z"
     }
   ],
-  "lastUpdated": "2026-12-02T17:13:52.094Z"
+  "lastUpdated": "2026-12-02T17:14:30.180Z"
 }
