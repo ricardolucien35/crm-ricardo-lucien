@@ -26202,7 +26202,25 @@
       "lastModified": "2026-12-02",
       "dateAdded": "2026-12-02",
       "addedAt": "2026-12-02T17:13:18.946Z"
+    },
+    {
+      "id": "mx6dxplq5zpkzepr5so",
+      "name": "Lily Mahring",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/lily.mahring",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": "2026-12-09",
+      "notes": "",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T17:13:52.094Z"
     }
   ],
-  "lastUpdated": "2026-12-02T17:13:18.946Z"
+  "lastUpdated": "2026-12-02T17:13:52.094Z"
 }
