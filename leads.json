@@ -26166,7 +26166,25 @@
       "lastModified": "2026-12-02",
       "dateAdded": "2026-12-02",
       "addedAt": "2026-12-02T17:12:14.512Z"
+    },
+    {
+      "id": "mx6dwcxdezvkdrbc4tb",
+      "name": "Carson Starns",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/carson.starns.16",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": "2026-12-09",
+      "notes": "",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T17:12:49.009Z"
     }
   ],
-  "lastUpdated": "2026-12-02T17:12:14.512Z"
+  "lastUpdated": "2026-12-02T17:12:49.009Z"
 }
