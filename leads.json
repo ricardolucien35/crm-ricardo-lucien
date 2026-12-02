@@ -26130,7 +26130,25 @@
       "lastModified": "2026-12-02",
       "dateAdded": "2026-12-02",
       "addedAt": "2026-12-02T17:10:58.128Z"
+    },
+    {
+      "id": "mx6duo89nj2a5lyqjve",
+      "name": "Maddie Paradise",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/maddie.phillips.7792#",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": "2026-12-09",
+      "notes": "",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T17:11:30.345Z"
     }
   ],
-  "lastUpdated": "2026-12-02T17:10:58.128Z"
+  "lastUpdated": "2026-12-02T17:11:30.345Z"
 }
