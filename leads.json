@@ -26076,7 +26076,25 @@
       "lastModified": "2026-12-02",
       "dateAdded": "2026-12-02",
       "addedAt": "2026-12-02T17:06:46.659Z"
+    },
+    {
+      "id": "mx6dpxa2pd3ewrrp79f",
+      "name": "Sophia Hollis",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/sophia.hollis.146",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": "2026-12-09",
+      "notes": "",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T17:07:48.794Z"
     }
   ],
-  "lastUpdated": "2026-12-02T17:06:46.659Z"
+  "lastUpdated": "2026-12-02T17:07:48.794Z"
 }
