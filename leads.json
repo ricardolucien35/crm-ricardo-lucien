@@ -26292,7 +26292,25 @@
       "lastModified": "2026-12-02",
       "dateAdded": "2026-12-02",
       "addedAt": "2026-12-02T17:16:34.929Z"
+    },
+    {
+      "id": "mx6e215r0dt9v04rmhx",
+      "name": "Justin Seek",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/justin.seek.180",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": "2026-12-09",
+      "notes": "",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T17:17:13.695Z"
     }
   ],
-  "lastUpdated": "2026-12-02T17:16:34.929Z"
+  "lastUpdated": "2026-12-02T17:17:13.695Z"
 }
