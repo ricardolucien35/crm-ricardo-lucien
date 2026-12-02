@@ -26238,7 +26238,25 @@
       "lastModified": "2026-12-02",
       "dateAdded": "2026-12-02",
       "addedAt": "2026-12-02T17:14:30.180Z"
+    },
+    {
+      "id": "mx6dza2nz56ijzqbom",
+      "name": "Kylee Graham",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/kylee.graham.56",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": "2026-12-09",
+      "notes": "",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T17:15:05.279Z"
     }
   ],
-  "lastUpdated": "2026-12-02T17:14:30.180Z"
+  "lastUpdated": "2026-12-02T17:15:05.279Z"
 }
