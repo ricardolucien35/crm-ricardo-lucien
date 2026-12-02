@@ -26256,7 +26256,25 @@
       "lastModified": "2026-12-02",
       "dateAdded": "2026-12-02",
       "addedAt": "2026-12-02T17:15:05.279Z"
+    },
+    {
+      "id": "mx6e08qa4sbyqtljfvf",
+      "name": "Eddy Mortera",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/eddy.mortera",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": "2026-12-09",
+      "notes": "",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T17:15:50.194Z"
     }
   ],
-  "lastUpdated": "2026-12-02T17:15:05.279Z"
+  "lastUpdated": "2026-12-02T17:15:50.194Z"
 }
