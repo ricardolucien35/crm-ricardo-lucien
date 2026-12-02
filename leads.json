@@ -26094,7 +26094,25 @@
       "lastModified": "2026-12-02",
       "dateAdded": "2026-12-02",
       "addedAt": "2026-12-02T17:07:48.794Z"
+    },
+    {
+      "id": "mx6dt0v7vltdat6q2gn",
+      "name": "Chase Terry",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/profile.php?id=61592345515787",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": "2026-12-09",
+      "notes": "",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T17:10:13.411Z"
     }
   ],
-  "lastUpdated": "2026-12-02T17:07:48.794Z"
+  "lastUpdated": "2026-12-02T17:10:13.411Z"
 }
