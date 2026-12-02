@@ -26058,7 +26058,25 @@
       "lastModified": "2026-12-02",
       "dateAdded": "2026-12-02",
       "addedAt": "2026-12-02T17:06:00.544Z"
+    },
+    {
+      "id": "mx6dolc3x5r45bnovk",
+      "name": "John Erneste",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/john.erneste",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": "2026-12-09",
+      "notes": "",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T17:06:46.659Z"
     }
   ],
-  "lastUpdated": "2026-12-02T17:06:00.544Z"
+  "lastUpdated": "2026-12-02T17:06:46.659Z"
 }
