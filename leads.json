@@ -19387,14 +19387,14 @@
       "phone": "",
       "social": "https://www.facebook.com/jonathan.arndt1",
       "source": "Facebook",
-      "status": "New Lead",
-      "videoSent": false,
+      "status": "Sent Video",
+      "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-03",
       "nextFollowUp": "2026-12-10",
       "notes": "",
-      "lastModified": "2026-12-03",
+      "lastModified": "2026-12-04",
       "dateAdded": "2026-11-03",
       "addedAt": "2026-11-04T00:07:50.130Z"
     },
@@ -26330,5 +26330,5 @@
       "addedAt": "2026-12-02T17:19:43.627Z"
     }
   ],
-  "lastUpdated": "2026-12-04T13:59:42.921Z"
+  "lastUpdated": "2026-12-04T14:10:49.974Z"
 }
