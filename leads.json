@@ -26724,7 +26724,25 @@
       "lastModified": "2026-12-06",
       "dateAdded": "2026-12-06",
       "addedAt": "2026-12-06T15:20:44.359Z"
+    },
+    {
+      "id": "mxbzo5vm75mc6d7s056",
+      "name": "Lismar",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-06",
+      "nextFollowUp": "2026-12-11",
+      "notes": "",
+      "lastModified": "2026-12-06",
+      "dateAdded": "2026-12-06",
+      "addedAt": "2026-12-06T15:21:09.058Z"
     }
   ],
-  "lastUpdated": "2026-12-06T15:20:44.359Z"
+  "lastUpdated": "2026-12-06T15:21:09.058Z"
 }
