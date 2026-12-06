@@ -26526,7 +26526,25 @@
       "lastModified": "2026-12-06",
       "dateAdded": "2026-12-06",
       "addedAt": "2026-12-06T15:08:03.401Z"
+    },
+    {
+      "id": "mxbz866yekg3bcyg1l",
+      "name": "Leslie Vegas",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-06",
+      "nextFollowUp": "2026-12-11",
+      "notes": "",
+      "lastModified": "2026-12-06",
+      "dateAdded": "2026-12-06",
+      "addedAt": "2026-12-06T15:08:42.970Z"
     }
   ],
-  "lastUpdated": "2026-12-06T15:08:03.401Z"
+  "lastUpdated": "2026-12-06T15:08:42.970Z"
 }
