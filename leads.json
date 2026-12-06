@@ -26832,7 +26832,25 @@
       "lastModified": "2026-12-06",
       "dateAdded": "2026-12-06",
       "addedAt": "2026-12-06T15:25:25.824Z"
+    },
+    {
+      "id": "mxbzuilvp0x2xt95s1",
+      "name": "Lore Insta Miami",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-06",
+      "nextFollowUp": "2026-12-11",
+      "notes": "",
+      "lastModified": "2026-12-06",
+      "dateAdded": "2026-12-06",
+      "addedAt": "2026-12-06T15:26:05.491Z"
     }
   ],
-  "lastUpdated": "2026-12-06T15:25:25.824Z"
+  "lastUpdated": "2026-12-06T15:26:05.491Z"
 }
