@@ -26580,7 +26580,25 @@
       "lastModified": "2026-12-06",
       "dateAdded": "2026-12-06",
       "addedAt": "2026-12-06T15:10:16.002Z"
+    },
+    {
+      "id": "mxbzawvpiftyvi1auqd",
+      "name": "Liako Lesotho",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-06",
+      "nextFollowUp": "2026-12-11",
+      "notes": "",
+      "lastModified": "2026-12-06",
+      "dateAdded": "2026-12-06",
+      "addedAt": "2026-12-06T15:10:50.869Z"
     }
   ],
-  "lastUpdated": "2026-12-06T15:10:16.002Z"
+  "lastUpdated": "2026-12-06T15:10:50.869Z"
 }
