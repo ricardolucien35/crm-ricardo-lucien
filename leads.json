@@ -26958,7 +26958,25 @@
       "lastModified": "2026-12-06",
       "dateAdded": "2026-12-06",
       "addedAt": "2026-12-06T15:31:35.621Z"
+    },
+    {
+      "id": "mxc0axp50in2lldb0w08",
+      "name": "Luis Amaro Miami",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-06",
+      "nextFollowUp": "2026-12-11",
+      "notes": "",
+      "lastModified": "2026-12-06",
+      "dateAdded": "2026-12-06",
+      "addedAt": "2026-12-06T15:38:51.545Z"
     }
   ],
-  "lastUpdated": "2026-12-06T15:31:35.621Z"
+  "lastUpdated": "2026-12-06T15:38:51.545Z"
 }
