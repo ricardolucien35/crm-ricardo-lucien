@@ -27030,7 +27030,25 @@
       "lastModified": "2026-12-06",
       "dateAdded": "2026-12-06",
       "addedAt": "2026-12-06T17:20:11.549Z"
+    },
+    {
+      "id": "mxc3ys96rlmmp7ddp8e",
+      "name": "Luis Gonzalez Leiva",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-06",
+      "nextFollowUp": "2026-12-11",
+      "notes": "",
+      "lastModified": "2026-12-06",
+      "dateAdded": "2026-12-06",
+      "addedAt": "2026-12-06T17:21:23.082Z"
     }
   ],
-  "lastUpdated": "2026-12-06T17:20:11.549Z"
+  "lastUpdated": "2026-12-06T17:21:23.082Z"
 }
