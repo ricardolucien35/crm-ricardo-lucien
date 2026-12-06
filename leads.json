@@ -27084,7 +27084,25 @@
       "lastModified": "2026-12-06",
       "dateAdded": "2026-12-06",
       "addedAt": "2026-12-06T17:24:28.208Z"
+    },
+    {
+      "id": "mxc44rz05fgi1a1ht43",
+      "name": "Luis Sainz",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/djluis.sainz",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-06",
+      "nextFollowUp": "2026-12-11",
+      "notes": "",
+      "lastModified": "2026-12-06",
+      "dateAdded": "2026-12-06",
+      "addedAt": "2026-12-06T17:26:02.652Z"
     }
   ],
-  "lastUpdated": "2026-12-06T17:24:28.208Z"
+  "lastUpdated": "2026-12-06T17:26:02.653Z"
 }
