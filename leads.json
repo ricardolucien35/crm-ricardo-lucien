@@ -27174,7 +27174,25 @@
       "lastModified": "2026-12-06",
       "dateAdded": "2026-12-06",
       "addedAt": "2026-12-06T17:43:34.269Z"
+    },
+    {
+      "id": "mxc4ti84ama3fq8x146",
+      "name": "Lupe Landmark",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-06",
+      "nextFollowUp": "2026-12-11",
+      "notes": "",
+      "lastModified": "2026-12-06",
+      "dateAdded": "2026-12-06",
+      "addedAt": "2026-12-06T17:45:16.420Z"
     }
   ],
-  "lastUpdated": "2026-12-06T17:43:34.269Z"
+  "lastUpdated": "2026-12-06T17:45:16.420Z"
 }
