@@ -26670,7 +26670,25 @@
       "lastModified": "2026-12-06",
       "dateAdded": "2026-12-06",
       "addedAt": "2026-12-06T15:18:02.740Z"
+    },
+    {
+      "id": "mxbzlhilpe7e7udxz1",
+      "name": "Linda China Vegas",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-06",
+      "nextFollowUp": "2026-12-11",
+      "notes": "",
+      "lastModified": "2026-12-06",
+      "dateAdded": "2026-12-06",
+      "addedAt": "2026-12-06T15:19:04.173Z"
     }
   ],
-  "lastUpdated": "2026-12-06T15:18:02.740Z"
+  "lastUpdated": "2026-12-06T15:19:04.173Z"
 }
