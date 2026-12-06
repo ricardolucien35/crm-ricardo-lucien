@@ -26940,7 +26940,25 @@
       "lastModified": "2026-12-06",
       "dateAdded": "2026-12-06",
       "addedAt": "2026-12-06T15:31:01.569Z"
+    },
+    {
+      "id": "mxc01lc5fljiq3hzygn",
+      "name": "Luis Alberto Melany",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-06",
+      "nextFollowUp": "2026-12-11",
+      "notes": "",
+      "lastModified": "2026-12-06",
+      "dateAdded": "2026-12-06",
+      "addedAt": "2026-12-06T15:31:35.621Z"
     }
   ],
-  "lastUpdated": "2026-12-06T15:31:01.569Z"
+  "lastUpdated": "2026-12-06T15:31:35.621Z"
 }
