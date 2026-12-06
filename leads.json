@@ -26742,7 +26742,25 @@
       "lastModified": "2026-12-06",
       "dateAdded": "2026-12-06",
       "addedAt": "2026-12-06T15:21:09.058Z"
+    },
+    {
+      "id": "mxbzpdv050l5hc75imp",
+      "name": "Maddie Eyes",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-06",
+      "nextFollowUp": "2026-12-11",
+      "notes": "",
+      "lastModified": "2026-12-06",
+      "dateAdded": "2026-12-06",
+      "addedAt": "2026-12-06T15:22:06.060Z"
     }
   ],
-  "lastUpdated": "2026-12-06T15:21:09.058Z"
+  "lastUpdated": "2026-12-06T15:22:06.060Z"
 }
