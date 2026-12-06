@@ -26400,7 +26400,25 @@
       "lastModified": "2026-12-06",
       "dateAdded": "2026-12-06",
       "addedAt": "2026-12-06T15:04:24.920Z"
+    },
+    {
+      "id": "mxbz38mcf55fr9o8dva",
+      "name": "Lawrence ACA",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-06",
+      "nextFollowUp": "2026-12-11",
+      "notes": "",
+      "lastModified": "2026-12-06",
+      "dateAdded": "2026-12-06",
+      "addedAt": "2026-12-06T15:04:52.836Z"
     }
   ],
-  "lastUpdated": "2026-12-06T15:04:24.920Z"
+  "lastUpdated": "2026-12-06T15:04:52.836Z"
 }
