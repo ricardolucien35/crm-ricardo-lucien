@@ -26328,7 +26328,25 @@
       "lastModified": "2026-12-02",
       "dateAdded": "2026-12-02",
       "addedAt": "2026-12-02T17:19:43.627Z"
+    },
+    {
+      "id": "mxbyznnf6w2u1l3vj9n",
+      "name": "Lana Sabla",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-06",
+      "nextFollowUp": "2026-12-11",
+      "notes": "",
+      "lastModified": "2026-12-06",
+      "dateAdded": "2026-12-06",
+      "addedAt": "2026-12-06T15:02:05.691Z"
     }
   ],
-  "lastUpdated": "2026-12-04T14:10:49.974Z"
+  "lastUpdated": "2026-12-06T15:02:05.691Z"
 }
