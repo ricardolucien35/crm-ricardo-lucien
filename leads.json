@@ -24468,9 +24468,9 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-23",
-      "nextFollowUp": "2026-12-08",
+      "nextFollowUp": null,
       "notes": "",
-      "lastModified": "2026-11-30",
+      "lastModified": "2026-12-09",
       "dateAdded": "2026-11-23",
       "addedAt": "2026-11-23T20:39:11.503Z"
     },
@@ -27194,5 +27194,5 @@
       "addedAt": "2026-12-06T17:45:16.420Z"
     }
   ],
-  "lastUpdated": "2026-12-09T13:12:52.820Z"
+  "lastUpdated": "2026-12-09T13:13:13.298Z"
 }
