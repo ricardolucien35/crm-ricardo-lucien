@@ -21660,9 +21660,9 @@
       "temperature": "Hot",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-03",
-      "nextFollowUp": "2026-12-08",
+      "nextFollowUp": "2026-12-13",
       "notes": "",
-      "lastModified": "2026-12-03",
+      "lastModified": "2026-12-09",
       "dateAdded": "2026-11-12",
       "addedAt": "2026-11-13T01:06:11.039Z"
     },
@@ -27194,5 +27194,5 @@
       "addedAt": "2026-12-06T17:45:16.420Z"
     }
   ],
-  "lastUpdated": "2026-12-09T23:36:36.443Z"
+  "lastUpdated": "2026-12-09T23:39:12.379Z"
 }
