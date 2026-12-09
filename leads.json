@@ -11038,10 +11038,10 @@
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
-      "lastContact": "2026-11-28",
-      "nextFollowUp": "2026-12-05",
+      "lastContact": "2026-12-09",
+      "nextFollowUp": "2026-12-11",
       "notes": "",
-      "lastModified": "2026-11-28",
+      "lastModified": "2026-12-09",
       "dateAdded": "2026-10-02",
       "addedAt": "2026-10-03T01:34:37.026Z"
     },
@@ -27194,5 +27194,5 @@
       "addedAt": "2026-12-06T17:45:16.420Z"
     }
   ],
-  "lastUpdated": "2026-12-09T18:43:22.734Z"
+  "lastUpdated": "2026-12-09T19:11:06.054Z"
 }
