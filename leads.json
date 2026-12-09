@@ -26732,14 +26732,14 @@
       "phone": "",
       "social": "",
       "source": "Other",
-      "status": "New Lead",
-      "videoSent": false,
+      "status": "Watched",
+      "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-06",
       "nextFollowUp": "2026-12-11",
       "notes": "",
-      "lastModified": "2026-12-06",
+      "lastModified": "2026-12-09",
       "dateAdded": "2026-12-06",
       "addedAt": "2026-12-06T15:21:09.058Z"
     },
@@ -27194,5 +27194,5 @@
       "addedAt": "2026-12-06T17:45:16.420Z"
     }
   ],
-  "lastUpdated": "2026-12-09T16:39:36.943Z"
+  "lastUpdated": "2026-12-09T16:40:29.143Z"
 }
