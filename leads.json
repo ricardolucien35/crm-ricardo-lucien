@@ -27480,7 +27480,25 @@
       "lastModified": "2026-12-11",
       "dateAdded": "2026-12-11",
       "addedAt": "2026-12-11T16:45:48.306Z"
+    },
+    {
+      "id": "mxj7wqpdjd674gwdaq",
+      "name": "Marco Mora FB KC",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": "2026-12-18",
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T16:46:09.457Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:45:48.306Z"
+  "lastUpdated": "2026-12-11T16:46:09.457Z"
 }
