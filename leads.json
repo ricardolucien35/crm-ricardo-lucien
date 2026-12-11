@@ -27210,7 +27210,25 @@
       "lastModified": "2026-12-11",
       "dateAdded": "2026-12-11",
       "addedAt": "2026-12-11T16:28:17.867Z"
+    },
+    {
+      "id": "mxj7b62ueupd8als6nm",
+      "name": "Maddy Bruder",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": "2026-12-18",
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T16:29:22.950Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:28:17.868Z"
+  "lastUpdated": "2026-12-11T16:29:22.950Z"
 }
