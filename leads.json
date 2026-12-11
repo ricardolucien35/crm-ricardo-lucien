@@ -27336,7 +27336,25 @@
       "lastModified": "2026-12-11",
       "dateAdded": "2026-12-11",
       "addedAt": "2026-12-11T16:34:16.189Z"
+    },
+    {
+      "id": "mxj7icrhboc9c07w9x7",
+      "name": "Manpreet Singh Australia",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": "2026-12-18",
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T16:34:58.205Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:34:16.189Z"
+  "lastUpdated": "2026-12-11T16:34:58.205Z"
 }
