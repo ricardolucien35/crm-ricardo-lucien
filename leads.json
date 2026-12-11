@@ -27246,7 +27246,25 @@
       "lastModified": "2026-12-11",
       "dateAdded": "2026-12-11",
       "addedAt": "2026-12-11T16:30:08.685Z"
+    },
+    {
+      "id": "mxj7cnan57lsxf0ax6k",
+      "name": "Armando Sierra",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": "2026-12-18",
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T16:30:31.919Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:30:08.685Z"
+  "lastUpdated": "2026-12-11T16:30:31.919Z"
 }
