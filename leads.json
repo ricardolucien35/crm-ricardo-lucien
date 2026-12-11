@@ -27282,7 +27282,25 @@
       "lastModified": "2026-12-11",
       "dateAdded": "2026-12-11",
       "addedAt": "2026-12-11T16:31:06.452Z"
+    },
+    {
+      "id": "mxj7e51t92wlbcasr5u",
+      "name": "Manny Fernandez IM",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": "2026-12-25",
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T16:31:41.585Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:31:06.452Z"
+  "lastUpdated": "2026-12-11T16:31:41.585Z"
 }
