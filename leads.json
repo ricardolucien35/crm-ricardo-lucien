@@ -27426,7 +27426,25 @@
       "lastModified": "2026-12-11",
       "dateAdded": "2026-12-11",
       "addedAt": "2026-12-11T16:44:38.406Z"
+    },
+    {
+      "id": "mxj7vc6ce3i8sgdm1jt",
+      "name": "Marcelo IM",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": "2026-12-18",
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T16:45:03.973Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:44:38.406Z"
+  "lastUpdated": "2026-12-11T16:45:03.973Z"
 }
