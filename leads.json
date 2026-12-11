@@ -27300,7 +27300,25 @@
       "lastModified": "2026-12-11",
       "dateAdded": "2026-12-11",
       "addedAt": "2026-12-11T16:31:41.585Z"
+    },
+    {
+      "id": "mxj7gmyh9k923lkse2n",
+      "name": "Manny Macias FB KC",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": "2026-12-18",
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T16:33:38.105Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:31:41.585Z"
+  "lastUpdated": "2026-12-11T16:33:38.105Z"
 }
