@@ -27264,7 +27264,25 @@
       "lastModified": "2026-12-11",
       "dateAdded": "2026-12-11",
       "addedAt": "2026-12-11T16:30:31.919Z"
+    },
+    {
+      "id": "mxj7ddxwwhakenpxvgr",
+      "name": "Mani Insta India",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": "2026-12-18",
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T16:31:06.452Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:30:31.919Z"
+  "lastUpdated": "2026-12-11T16:31:06.452Z"
 }
