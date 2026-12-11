@@ -27444,7 +27444,25 @@
       "lastModified": "2026-12-11",
       "dateAdded": "2026-12-11",
       "addedAt": "2026-12-11T16:45:03.973Z"
+    },
+    {
+      "id": "mxj7vti7m19bwv3qx2",
+      "name": "Marco Alessio",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": "2026-12-18",
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T16:45:26.431Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:45:03.973Z"
+  "lastUpdated": "2026-12-11T16:45:26.431Z"
 }
