@@ -27192,7 +27192,25 @@
       "lastModified": "2026-12-06",
       "dateAdded": "2026-12-06",
       "addedAt": "2026-12-06T17:45:16.420Z"
+    },
+    {
+      "id": "mxj79ruzl5n0t1deg3l",
+      "name": "Maca Chile",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": "2026-12-18",
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T16:28:17.867Z"
     }
   ],
-  "lastUpdated": "2026-12-10T23:34:24.964Z"
+  "lastUpdated": "2026-12-11T16:28:17.868Z"
 }
