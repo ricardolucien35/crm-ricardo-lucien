@@ -27372,7 +27372,25 @@
       "lastModified": "2026-12-11",
       "dateAdded": "2026-12-11",
       "addedAt": "2026-12-11T16:38:28.643Z"
+    },
+    {
+      "id": "mxj7nytqd1ki1q7exz9",
+      "name": "Manuela Gutierrez FB KC",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": "2026-12-18",
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T16:39:20.078Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:38:28.643Z"
+  "lastUpdated": "2026-12-11T16:39:20.078Z"
 }
