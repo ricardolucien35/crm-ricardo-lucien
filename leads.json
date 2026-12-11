@@ -27390,7 +27390,25 @@
       "lastModified": "2026-12-11",
       "dateAdded": "2026-12-11",
       "addedAt": "2026-12-11T16:39:20.078Z"
+    },
+    {
+      "id": "mxj7u3t58ztugj5h4kq",
+      "name": "Marce Insta Monterrey",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": "2026-12-18",
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T16:44:06.473Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:39:20.078Z"
+  "lastUpdated": "2026-12-11T16:44:06.473Z"
 }
