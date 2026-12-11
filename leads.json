@@ -27408,7 +27408,25 @@
       "lastModified": "2026-12-11",
       "dateAdded": "2026-12-11",
       "addedAt": "2026-12-11T16:44:06.473Z"
+    },
+    {
+      "id": "mxj7usg629cylttf0rw",
+      "name": "Marcelo Caserta",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-11",
+      "nextFollowUp": "2026-12-18",
+      "notes": "",
+      "lastModified": "2026-12-11",
+      "dateAdded": "2026-12-11",
+      "addedAt": "2026-12-11T16:44:38.406Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:44:06.473Z"
+  "lastUpdated": "2026-12-11T16:44:38.406Z"
 }
