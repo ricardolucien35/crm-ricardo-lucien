@@ -27678,7 +27678,25 @@
       "lastModified": "2026-12-12",
       "dateAdded": "2026-12-12",
       "addedAt": "2026-12-12T15:58:34.712Z"
+    },
+    {
+      "id": "mxklnu73aiatzcxopos",
+      "name": "Maria Gonzalez IM",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-12",
+      "nextFollowUp": "2026-12-19",
+      "notes": "",
+      "lastModified": "2026-12-12",
+      "dateAdded": "2026-12-12",
+      "addedAt": "2026-12-12T15:58:54.879Z"
     }
   ],
-  "lastUpdated": "2026-12-12T15:58:34.712Z"
+  "lastUpdated": "2026-12-12T15:58:54.879Z"
 }
