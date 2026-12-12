@@ -27570,7 +27570,25 @@
       "lastModified": "2026-12-12",
       "dateAdded": "2026-12-12",
       "addedAt": "2026-12-12T15:54:49.763Z"
+    },
+    {
+      "id": "mxklj2lc8oflj9za2ig",
+      "name": "Maria Alejandra Canada",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-12",
+      "nextFollowUp": "2026-12-19",
+      "notes": "",
+      "lastModified": "2026-12-12",
+      "dateAdded": "2026-12-12",
+      "addedAt": "2026-12-12T15:55:12.480Z"
     }
   ],
-  "lastUpdated": "2026-12-12T15:54:49.763Z"
+  "lastUpdated": "2026-12-12T15:55:12.480Z"
 }
