@@ -27642,7 +27642,25 @@
       "lastModified": "2026-12-12",
       "dateAdded": "2026-12-12",
       "addedAt": "2026-12-12T15:56:20.347Z"
+    },
+    {
+      "id": "mxklmetykve1zylvt2n",
+      "name": "Maria Bitter",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-12",
+      "nextFollowUp": "2026-12-19",
+      "notes": "",
+      "lastModified": "2026-12-12",
+      "dateAdded": "2026-12-12",
+      "addedAt": "2026-12-12T15:57:48.310Z"
     }
   ],
-  "lastUpdated": "2026-12-12T15:56:20.347Z"
+  "lastUpdated": "2026-12-12T15:57:48.310Z"
 }
