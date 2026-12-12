@@ -27696,7 +27696,25 @@
       "lastModified": "2026-12-12",
       "dateAdded": "2026-12-12",
       "addedAt": "2026-12-12T15:58:54.879Z"
+    },
+    {
+      "id": "mxklobzth1lwnh5mbrg",
+      "name": "Maria Jose Torrealba",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-12",
+      "nextFollowUp": "2026-12-19",
+      "notes": "",
+      "lastModified": "2026-12-12",
+      "dateAdded": "2026-12-12",
+      "addedAt": "2026-12-12T15:59:17.945Z"
     }
   ],
-  "lastUpdated": "2026-12-12T15:58:54.879Z"
+  "lastUpdated": "2026-12-12T15:59:17.945Z"
 }
