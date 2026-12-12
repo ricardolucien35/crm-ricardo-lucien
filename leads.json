@@ -27606,7 +27606,25 @@
       "lastModified": "2026-12-12",
       "dateAdded": "2026-12-12",
       "addedAt": "2026-12-12T15:55:39.198Z"
+    },
+    {
+      "id": "mxklk1h2j8bjg4cy99",
+      "name": "Maria Andreina UTA",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-12",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-12",
+      "dateAdded": "2026-12-12",
+      "addedAt": "2026-12-12T15:55:57.686Z"
     }
   ],
-  "lastUpdated": "2026-12-12T15:55:39.198Z"
+  "lastUpdated": "2026-12-12T15:55:57.686Z"
 }
