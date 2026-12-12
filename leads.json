@@ -27552,7 +27552,25 @@
       "lastModified": "2026-12-12",
       "dateAdded": "2026-12-12",
       "addedAt": "2026-12-12T15:54:27.964Z"
+    },
+    {
+      "id": "mxklil2bsnzfup1vvd",
+      "name": "Mari Tik Tok NY",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-12",
+      "nextFollowUp": "2026-12-19",
+      "notes": "",
+      "lastModified": "2026-12-12",
+      "dateAdded": "2026-12-12",
+      "addedAt": "2026-12-12T15:54:49.763Z"
     }
   ],
-  "lastUpdated": "2026-12-12T15:54:27.964Z"
+  "lastUpdated": "2026-12-12T15:54:49.763Z"
 }
