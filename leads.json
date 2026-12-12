@@ -27534,7 +27534,25 @@
       "lastModified": "2026-12-11",
       "dateAdded": "2026-12-11",
       "addedAt": "2026-12-11T16:47:53.091Z"
+    },
+    {
+      "id": "mxkli48scqjkbocgzh6",
+      "name": "Mari Ramirez UTA",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Other",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-12",
+      "nextFollowUp": "2026-12-19",
+      "notes": "",
+      "lastModified": "2026-12-12",
+      "dateAdded": "2026-12-12",
+      "addedAt": "2026-12-12T15:54:27.964Z"
     }
   ],
-  "lastUpdated": "2026-12-12T13:45:52.837Z"
+  "lastUpdated": "2026-12-12T15:54:27.964Z"
 }
