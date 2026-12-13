@@ -25134,10 +25134,10 @@
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
-      "lastContact": "2026-12-04",
-      "nextFollowUp": "2026-12-11",
+      "lastContact": "2026-12-13",
+      "nextFollowUp": "2026-12-20",
       "notes": "",
-      "lastModified": "2026-12-04",
+      "lastModified": "2026-12-13",
       "dateAdded": "2026-11-25",
       "addedAt": "2026-11-25T15:38:28.460Z"
     },
@@ -27716,5 +27716,5 @@
       "addedAt": "2026-12-12T15:59:17.945Z"
     }
   ],
-  "lastUpdated": "2026-12-13T16:03:32.712Z"
+  "lastUpdated": "2026-12-13T16:09:01.072Z"
 }
