@@ -298,10 +298,10 @@
       "status": "Watched",
       "temperature": "Warm",
       "lastAction": "Initial Contact",
-      "lastContact": "2026-12-09",
-      "nextFollowUp": "2026-12-16",
+      "lastContact": "2026-12-17",
+      "nextFollowUp": "2026-12-25",
       "notes": "",
-      "lastModified": "2026-12-09",
+      "lastModified": "2026-12-17",
       "dateAdded": "2026-05-18",
       "videoSent": true
     },
@@ -27716,5 +27716,5 @@
       "addedAt": "2026-12-12T15:59:17.945Z"
     }
   ],
-  "lastUpdated": "2026-12-15T21:25:30.078Z"
+  "lastUpdated": "2026-12-17T12:17:39.949Z"
 }
