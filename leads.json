@@ -12654,16 +12654,17 @@
       "phone": "",
       "social": "https://www.facebook.com/michael.mcgee.39545464",
       "source": "Facebook",
-      "status": "New Lead",
-      "videoSent": false,
+      "status": "Customer",
+      "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-15",
       "nextFollowUp": "2026-12-16",
       "notes": "",
-      "lastModified": "2026-12-15",
+      "lastModified": "2026-12-18",
       "dateAdded": "2026-10-06",
-      "addedAt": "2026-10-06T15:57:44.191Z"
+      "addedAt": "2026-10-06T15:57:44.191Z",
+      "customerSince": "2026-12-18"
     },
     {
       "id": "muwv560ulgxn6dfvkms",
@@ -27716,5 +27717,5 @@
       "addedAt": "2026-12-12T15:59:17.945Z"
     }
   ],
-  "lastUpdated": "2026-12-18T00:43:27.305Z"
+  "lastUpdated": "2026-12-18T13:07:34.555Z"
 }
