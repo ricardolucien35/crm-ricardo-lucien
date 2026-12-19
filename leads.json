@@ -27841,7 +27841,25 @@
       "lastModified": "2026-12-19",
       "dateAdded": "2026-12-19",
       "addedAt": "2026-12-19T13:15:54.411Z"
+    },
+    {
+      "id": "mxufxp401r57gdz06du",
+      "name": "Marilyn Gamboa",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-19",
+      "nextFollowUp": "2026-12-24",
+      "notes": "",
+      "lastModified": "2026-12-19",
+      "dateAdded": "2026-12-19",
+      "addedAt": "2026-12-19T13:16:18.912Z"
     }
   ],
-  "lastUpdated": "2026-12-19T13:15:54.411Z"
+  "lastUpdated": "2026-12-19T13:16:18.912Z"
 }
