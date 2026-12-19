@@ -27967,7 +27967,25 @@
       "lastModified": "2026-12-19",
       "dateAdded": "2026-12-19",
       "addedAt": "2026-12-19T15:24:36.678Z"
+    },
+    {
+      "id": "mxukjdy4df6p1tnzz3",
+      "name": "Anna Sandford",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/anna.sanford.564",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-19",
+      "nextFollowUp": "2026-12-26",
+      "notes": "",
+      "lastModified": "2026-12-19",
+      "dateAdded": "2026-12-19",
+      "addedAt": "2026-12-19T15:25:09.340Z"
     }
   ],
-  "lastUpdated": "2026-12-19T15:24:36.678Z"
+  "lastUpdated": "2026-12-19T15:25:09.340Z"
 }
