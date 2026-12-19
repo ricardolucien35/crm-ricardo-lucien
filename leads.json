@@ -27895,7 +27895,25 @@
       "lastModified": "2026-12-19",
       "dateAdded": "2026-12-19",
       "addedAt": "2026-12-19T13:23:35.565Z"
+    },
+    {
+      "id": "mxug81d4jvz6r5fg53",
+      "name": "Mario UTA Tenis",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-19",
+      "nextFollowUp": null,
+      "notes": "",
+      "lastModified": "2026-12-19",
+      "dateAdded": "2026-12-19",
+      "addedAt": "2026-12-19T13:24:21.352Z"
     }
   ],
-  "lastUpdated": "2026-12-19T13:23:35.565Z"
+  "lastUpdated": "2026-12-19T13:24:21.352Z"
 }
