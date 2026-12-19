@@ -28129,7 +28129,25 @@
       "lastModified": "2026-12-19",
       "dateAdded": "2026-12-19",
       "addedAt": "2026-12-19T15:30:08.902Z"
+    },
+    {
+      "id": "mxukqhy58hk3xq2yb39",
+      "name": "Cole Nichols",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/profile.php?id=100083697457748",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-19",
+      "nextFollowUp": "2026-12-26",
+      "notes": "",
+      "lastModified": "2026-12-19",
+      "dateAdded": "2026-12-19",
+      "addedAt": "2026-12-19T15:30:41.117Z"
     }
   ],
-  "lastUpdated": "2026-12-19T15:30:08.902Z"
+  "lastUpdated": "2026-12-19T15:30:41.117Z"
 }
