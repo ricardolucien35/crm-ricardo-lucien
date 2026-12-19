@@ -28291,7 +28291,25 @@
       "lastModified": "2026-12-19",
       "dateAdded": "2026-12-19",
       "addedAt": "2026-12-19T15:36:14.264Z"
+    },
+    {
+      "id": "mxukyhaxlix5orpa4wm",
+      "name": "Michael Utt",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/michael.utt.18",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-19",
+      "nextFollowUp": "2026-12-26",
+      "notes": "",
+      "lastModified": "2026-12-19",
+      "dateAdded": "2026-12-19",
+      "addedAt": "2026-12-19T15:36:53.529Z"
     }
   ],
-  "lastUpdated": "2026-12-19T15:36:14.264Z"
+  "lastUpdated": "2026-12-19T15:36:53.529Z"
 }
