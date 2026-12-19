@@ -27787,7 +27787,25 @@
       "lastModified": "2026-12-19",
       "dateAdded": "2026-12-19",
       "addedAt": "2026-12-19T13:08:28.162Z"
+    },
+    {
+      "id": "mxuforf3kl7o7xop25h",
+      "name": "Mariana Mora Bri",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-19",
+      "nextFollowUp": "2026-12-20",
+      "notes": "",
+      "lastModified": "2026-12-19",
+      "dateAdded": "2026-12-19",
+      "addedAt": "2026-12-19T13:09:21.999Z"
     }
   ],
-  "lastUpdated": "2026-12-19T13:08:28.162Z"
+  "lastUpdated": "2026-12-19T13:09:21.999Z"
 }
