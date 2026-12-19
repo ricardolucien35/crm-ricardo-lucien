@@ -28201,7 +28201,25 @@
       "lastModified": "2026-12-19",
       "dateAdded": "2026-12-19",
       "addedAt": "2026-12-19T15:32:36.900Z"
+    },
+    {
+      "id": "mxuktu319wkme6rjoww",
+      "name": "Grace Hough",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/grace.annika.31",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-19",
+      "nextFollowUp": "2026-12-26",
+      "notes": "",
+      "lastModified": "2026-12-19",
+      "dateAdded": "2026-12-19",
+      "addedAt": "2026-12-19T15:33:16.813Z"
     }
   ],
-  "lastUpdated": "2026-12-19T15:32:36.900Z"
+  "lastUpdated": "2026-12-19T15:33:16.813Z"
 }
