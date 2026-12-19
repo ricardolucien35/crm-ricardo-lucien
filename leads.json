@@ -6140,10 +6140,10 @@
       "videoSent": true,
       "temperature": "Hot",
       "lastAction": "Initial Contact",
-      "lastContact": "2026-12-18",
-      "nextFollowUp": "2026-12-19",
+      "lastContact": "2026-12-19",
+      "nextFollowUp": "2026-12-24",
       "notes": "",
-      "lastModified": "2026-12-18",
+      "lastModified": "2026-12-19",
       "dateAdded": "2026-07-12",
       "addedAt": "2026-07-13T02:33:57.475Z",
       "customerSince": "2026-09-09"
@@ -28311,5 +28311,5 @@
       "addedAt": "2026-12-19T15:36:53.529Z"
     }
   ],
-  "lastUpdated": "2026-12-19T15:43:36.478Z"
+  "lastUpdated": "2026-12-19T15:45:05.259Z"
 }
