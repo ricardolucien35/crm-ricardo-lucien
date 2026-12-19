@@ -28003,7 +28003,25 @@
       "lastModified": "2026-12-19",
       "dateAdded": "2026-12-19",
       "addedAt": "2026-12-19T15:25:41.374Z"
+    },
+    {
+      "id": "mxukkxg8h6brj06xcz",
+      "name": "Mackenzie Stauffer",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/mackenzie.stauffer.5",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-19",
+      "nextFollowUp": "2026-12-26",
+      "notes": "",
+      "lastModified": "2026-12-19",
+      "dateAdded": "2026-12-19",
+      "addedAt": "2026-12-19T15:26:21.272Z"
     }
   ],
-  "lastUpdated": "2026-12-19T15:25:41.374Z"
+  "lastUpdated": "2026-12-19T15:26:21.272Z"
 }
