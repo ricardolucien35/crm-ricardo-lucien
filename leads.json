@@ -28057,7 +28057,25 @@
       "lastModified": "2026-12-19",
       "dateAdded": "2026-12-19",
       "addedAt": "2026-12-19T15:27:38.917Z"
+    },
+    {
+      "id": "mxuknfl543b5mtsmvyb",
+      "name": "Ben Schwind",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/ben.schwind.7",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-19",
+      "nextFollowUp": "2026-12-26",
+      "notes": "",
+      "lastModified": "2026-12-19",
+      "dateAdded": "2026-12-19",
+      "addedAt": "2026-12-19T15:28:18.089Z"
     }
   ],
-  "lastUpdated": "2026-12-19T15:27:38.917Z"
+  "lastUpdated": "2026-12-19T15:28:18.089Z"
 }
