@@ -28039,7 +28039,25 @@
       "lastModified": "2026-12-19",
       "dateAdded": "2026-12-19",
       "addedAt": "2026-12-19T15:26:54.870Z"
+    },
+    {
+      "id": "mxukmld1nh33cqh5c8",
+      "name": "Carly Vandervoot",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/carly.vandervoort",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-19",
+      "nextFollowUp": "2026-12-26",
+      "notes": "",
+      "lastModified": "2026-12-19",
+      "dateAdded": "2026-12-19",
+      "addedAt": "2026-12-19T15:27:38.917Z"
     }
   ],
-  "lastUpdated": "2026-12-19T15:26:54.870Z"
+  "lastUpdated": "2026-12-19T15:27:38.917Z"
 }
