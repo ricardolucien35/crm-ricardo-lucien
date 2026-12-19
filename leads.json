@@ -28255,7 +28255,25 @@
       "lastModified": "2026-12-19",
       "dateAdded": "2026-12-19",
       "addedAt": "2026-12-19T15:34:58.648Z"
+    },
+    {
+      "id": "mxukwp575u1m9e0d84k",
+      "name": "Abby Reye",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/profile.php?id=100081119423297",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-19",
+      "nextFollowUp": "2026-12-26",
+      "notes": "",
+      "lastModified": "2026-12-19",
+      "dateAdded": "2026-12-19",
+      "addedAt": "2026-12-19T15:35:30.379Z"
     }
   ],
-  "lastUpdated": "2026-12-19T15:34:58.648Z"
+  "lastUpdated": "2026-12-19T15:35:30.379Z"
 }
