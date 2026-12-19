@@ -27715,7 +27715,25 @@
       "lastModified": "2026-12-12",
       "dateAdded": "2026-12-12",
       "addedAt": "2026-12-12T15:59:17.945Z"
+    },
+    {
+      "id": "mxufl9sx3aazk9z9aku",
+      "name": "Maria Romero",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-19",
+      "nextFollowUp": "2026-12-26",
+      "notes": "",
+      "lastModified": "2026-12-19",
+      "dateAdded": "2026-12-19",
+      "addedAt": "2026-12-19T13:06:39.201Z"
     }
   ],
-  "lastUpdated": "2026-12-19T12:45:42.557Z"
+  "lastUpdated": "2026-12-19T13:06:39.201Z"
 }
