@@ -28147,7 +28147,25 @@
       "lastModified": "2026-12-19",
       "dateAdded": "2026-12-19",
       "addedAt": "2026-12-19T15:30:41.117Z"
+    },
+    {
+      "id": "mxukr8ond0tk7cv34yn",
+      "name": "Maddie Vargo",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/maddie.vargo.2025",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-19",
+      "nextFollowUp": "2026-12-26",
+      "notes": "",
+      "lastModified": "2026-12-19",
+      "dateAdded": "2026-12-19",
+      "addedAt": "2026-12-19T15:31:15.767Z"
     }
   ],
-  "lastUpdated": "2026-12-19T15:30:41.117Z"
+  "lastUpdated": "2026-12-19T15:31:15.767Z"
 }
