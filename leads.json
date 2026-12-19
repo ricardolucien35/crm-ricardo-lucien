@@ -28093,7 +28093,25 @@
       "lastModified": "2026-12-19",
       "dateAdded": "2026-12-19",
       "addedAt": "2026-12-19T15:28:58.586Z"
+    },
+    {
+      "id": "mxukp0qwgz0bbbdj82k",
+      "name": "Avery Glover",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/profile.php?id=100006168886881",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-19",
+      "nextFollowUp": "2026-12-26",
+      "notes": "",
+      "lastModified": "2026-12-19",
+      "dateAdded": "2026-12-19",
+      "addedAt": "2026-12-19T15:29:32.168Z"
     }
   ],
-  "lastUpdated": "2026-12-19T15:28:58.586Z"
+  "lastUpdated": "2026-12-19T15:29:32.168Z"
 }
