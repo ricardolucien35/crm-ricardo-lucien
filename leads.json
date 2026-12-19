@@ -28021,7 +28021,25 @@
       "lastModified": "2026-12-19",
       "dateAdded": "2026-12-19",
       "addedAt": "2026-12-19T15:26:21.272Z"
+    },
+    {
+      "id": "mxuklndiqgzle7fvxl",
+      "name": "Khyler Brewer",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/khyler.brewer",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-19",
+      "nextFollowUp": "2026-12-26",
+      "notes": "",
+      "lastModified": "2026-12-19",
+      "dateAdded": "2026-12-19",
+      "addedAt": "2026-12-19T15:26:54.870Z"
     }
   ],
-  "lastUpdated": "2026-12-19T15:26:21.272Z"
+  "lastUpdated": "2026-12-19T15:26:54.870Z"
 }
