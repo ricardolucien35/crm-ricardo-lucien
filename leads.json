@@ -27985,7 +27985,25 @@
       "lastModified": "2026-12-19",
       "dateAdded": "2026-12-19",
       "addedAt": "2026-12-19T15:25:09.340Z"
+    },
+    {
+      "id": "mxukk2ny10k9di4w511",
+      "name": "Jeffrey Cochran",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/jeffrey.cochran.90",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-19",
+      "nextFollowUp": "2026-12-26",
+      "notes": "",
+      "lastModified": "2026-12-19",
+      "dateAdded": "2026-12-19",
+      "addedAt": "2026-12-19T15:25:41.374Z"
     }
   ],
-  "lastUpdated": "2026-12-19T15:25:09.340Z"
+  "lastUpdated": "2026-12-19T15:25:41.374Z"
 }
