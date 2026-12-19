@@ -27877,7 +27877,25 @@
       "lastModified": "2026-12-19",
       "dateAdded": "2026-12-19",
       "addedAt": "2026-12-19T13:19:12.356Z"
+    },
+    {
+      "id": "mxug72199snxur1zmu7",
+      "name": "Marino",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-19",
+      "nextFollowUp": "2026-12-24",
+      "notes": "",
+      "lastModified": "2026-12-19",
+      "dateAdded": "2026-12-19",
+      "addedAt": "2026-12-19T13:23:35.565Z"
     }
   ],
-  "lastUpdated": "2026-12-19T13:19:12.356Z"
+  "lastUpdated": "2026-12-19T13:23:35.565Z"
 }
