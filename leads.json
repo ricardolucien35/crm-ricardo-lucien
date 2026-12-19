@@ -27805,7 +27805,25 @@
       "lastModified": "2026-12-19",
       "dateAdded": "2026-12-19",
       "addedAt": "2026-12-19T13:09:21.999Z"
+    },
+    {
+      "id": "mxufwrb48wohycslbt5",
+      "name": "Mariangela Caserta",
+      "email": "",
+      "phone": "",
+      "social": "",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-19",
+      "nextFollowUp": "2026-12-24",
+      "notes": "",
+      "lastModified": "2026-12-19",
+      "dateAdded": "2026-12-19",
+      "addedAt": "2026-12-19T13:15:35.104Z"
     }
   ],
-  "lastUpdated": "2026-12-19T13:09:21.999Z"
+  "lastUpdated": "2026-12-19T13:15:35.104Z"
 }
