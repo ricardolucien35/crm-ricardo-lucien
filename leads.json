@@ -28273,7 +28273,25 @@
       "lastModified": "2026-12-19",
       "dateAdded": "2026-12-19",
       "addedAt": "2026-12-19T15:35:30.379Z"
+    },
+    {
+      "id": "mxukxn08aqxjyhyksvr",
+      "name": "Luke Crawford",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/luke.crawford.965",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-19",
+      "nextFollowUp": "2026-12-26",
+      "notes": "",
+      "lastModified": "2026-12-19",
+      "dateAdded": "2026-12-19",
+      "addedAt": "2026-12-19T15:36:14.264Z"
     }
   ],
-  "lastUpdated": "2026-12-19T15:35:30.379Z"
+  "lastUpdated": "2026-12-19T15:36:14.264Z"
 }
