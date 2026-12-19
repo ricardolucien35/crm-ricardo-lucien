@@ -26589,14 +26589,14 @@
       "phone": "",
       "social": "",
       "source": "Other",
-      "status": "Sent Video",
+      "status": "Watched",
       "videoSent": true,
       "temperature": "Warm",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-17",
       "nextFollowUp": "2026-12-19",
       "notes": "",
-      "lastModified": "2026-12-17",
+      "lastModified": "2026-12-19",
       "dateAdded": "2026-12-06",
       "addedAt": "2026-12-06T15:10:50.869Z"
     },
@@ -27717,5 +27717,5 @@
       "addedAt": "2026-12-12T15:59:17.945Z"
     }
   ],
-  "lastUpdated": "2026-12-19T12:28:11.931Z"
+  "lastUpdated": "2026-12-19T12:34:29.385Z"
 }
