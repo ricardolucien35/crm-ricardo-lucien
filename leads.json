@@ -27687,14 +27687,14 @@
       "phone": "",
       "social": "",
       "source": "Facebook",
-      "status": "New Lead",
-      "videoSent": false,
+      "status": "Sent Video",
+      "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
-      "lastContact": "2026-12-12",
-      "nextFollowUp": "2026-12-19",
+      "lastContact": "2026-12-19",
+      "nextFollowUp": "2026-12-20",
       "notes": "",
-      "lastModified": "2026-12-12",
+      "lastModified": "2026-12-19",
       "dateAdded": "2026-12-12",
       "addedAt": "2026-12-12T15:58:54.879Z"
     },
@@ -27717,5 +27717,5 @@
       "addedAt": "2026-12-12T15:59:17.945Z"
     }
   ],
-  "lastUpdated": "2026-12-19T12:34:29.385Z"
+  "lastUpdated": "2026-12-19T12:45:42.557Z"
 }
